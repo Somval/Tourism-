@@ -1,0 +1,130 @@
+* {
+    margin: 0;
+    padding: 0;
+    transition: 0.7s ease-in-out;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    scroll-behavior: smooth;
+    box-sizing: border-box;
+}      
+#scrollToTopButton {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    display: none;
+    z-index: 9999;
+    background-color: #04AA6D;
+  }
+  
+  #scrollToTopButton i {
+    width: 50px;
+    height: 20px;
+    margin-top: 20px;
+  }
+/* navbar */
+.navbar.scrolled {
+    background-color: #04AA6D;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+    color: #fff;
+}
+
+.navbar.scrolled a:hover {
+    color: #fff;
+}
+
+#navbar-toggler {
+    display: none;
+    /* background-color: white; */
+    background: transparent;
+    color: white;
+}
+.navbar{
+    background-color: transparent;
+    /* background-color: #04AA6D; */
+}
+.navbar-nav {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    /* padding-right: 200px; */
+}
+
+#navbar-nav li {
+    margin-left: 2rem;
+
+}
+
+.navli ul li a {
+    text-decoration: none;
+    color: white;
+    /* letter-spacing: 2px; */
+    scroll-behavior: smooth;
+    /* transition: 5s all ease; */
+    /* text-transform: uppercase; */
+}
+
+.navli ul li a:hover {
+    color: #fff;
+}
+
+.dropdown-item {
+    color: #04AA6D;
+}
+.logo img{
+    height: 100px;
+    width: 150px;
+}
+/* image of home page */
+.header {
+    background: url(../image/Flight-Ticket-Offers.jpg) no-repeat;
+    height: 100vh;
+    background-size: cover;
+    /* background-position: center; */
+    background-attachment: fixed;
+}
+@media screen and (max-width: 700px) {
+    #navbar-toggler {
+        display: block;
+    }
+
+    .di {
+        font-size: 70px;
+    }
+
+    #navbar-nav {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        bottom: 0;
+        width: 200px;
+        background-color: #fff;
+        z-index: 9999;
+        padding: 1rem;
+        box-shadow: 2px 0 10px rgba(0, 0, 0, 0.3);
+    }
+
+    #navbar-nav li {
+        margin-left: 0;
+        margin-bottom: 1rem;
+    }
+
+    #navbar-nav.show {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .navli ul li a {
+        color: #04AA6D;
+    }
+
+    .navli ul li a:hover {
+        color: #04AA6D;
+    }
+    .footer {
+        display: block;
+    }
+    .navbar.scrolled a {
+        color: #04AA6D;
+    }
+}    

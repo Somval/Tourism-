@@ -1,0 +1,56 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    transition: 1s ease-in-out;
+    scroll-behavior: smooth;
+}
+/* Style the form element with a border around it */
+form{
+    background-color: #04AA6D;
+    /* background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(../image/pexels-asad-photo-maldives-1266831.jpg); */
+}
+
+/* Add some padding and a grey background color to containers */
+.container {
+    padding: 18px;
+    background-color: #04AA6D;
+}
+.con{
+    text-align: center;
+}
+.co{
+    text-align: center;
+}
+/* Style the input elements and the submit button */
+input[type=text] {
+    width: 40%;
+    padding: 12px;  
+    margin: 8px 0;
+    display: inline-block;
+    border: 1px solid #ccc;  
+    box-sizing: border-box;
+    margin: 5px;
+}
+.re{
+    display: flex;
+    justify-content: center;
+
+}
+/* Add margins to the checkbox */
+input[type=checkbox] {
+    margin: 0px;
+}
+
+/* Style the submit button */
+input[type=submit] {
+    width: 100px;
+    background-color: #04AA6D;
+    color: white;
+    border: none;
+    border: 1px solid white;
+}
+.sub{
+    text-align: center;
+}

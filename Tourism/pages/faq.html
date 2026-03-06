@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../fonts/css/all.min.css">
+    <link rel="stylesheet" href="../style/faq.css">
+    <title>accord</title>
+</head>
+<body>
+    <!-- <div class="accordion" id="accordionparent">
+        <div class="image-box">
+            <img src="../image/istockphoto-1372127229-612x612.jpg" alt="">
+        </div> 
+        <div class="accordion-text">
+            <div class="title"> FAQ</div>
+        <div class="faq-text">
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#collapseOne">Accordion Item #1jjjjjjjjjjjjjjjjjjjjjjjjjjj</button>
+                </h2>
+                <div id="collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionparent">
+                    <div class="accordion-body">
+                        <p>This is the first Item</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">Accordion Item #1</button>
+                </h2>
+                <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionparent">
+                    <div class="accordion-body">
+                        <p>This is the first Item</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">Accordion Item #1</button>
+                </h2>
+                <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionparent">
+                    <div class="accordion-body">
+                        <p>This is the first Item</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">Accordion Item #1</button>
+                </h2>
+                <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionparent">
+                    <div class="accordion-body">
+                        <p>This is the first Item</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">Accordion Item #1</button>
+                </h2>
+                <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionparent">
+                    <div class="accordion-body">
+                        <p>This is the first Item</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div> -->
+    <div class="slider">
+        <div class="slide">
+          <p><img src="../image/9mobile-logo-removebg-preview.png" alt=""></p>
+        </div>
+        <div class="slide">
+          <p><img src="../image/Abacha.jpg" alt=""></p>
+        </div>
+        <div class="slide">
+          <p><img src="../image/about.jpg" alt=""></p>
+        </div>
+        <div class="slide">
+          <p><img src="../image/9mobile-logo-removebg-preview.png" alt=""></p>
+        </div>
+        <div class="slide">
+          <p><img src="../image/9mobile-logo-removebg-preview.png" alt=""></p>
+        </div>
+        <div class="slide">
+          <p><img src="../image/9mobile-logo-removebg-preview.png" alt=""></p>
+        </div>
+    </div>
+      
+      <button class="prev">Prev</button>
+      <button class="next">Next</button>
+     <script>
+        const slider = document.querySelector('.slider');
+        const slides = slider.querySelectorAll('.slide');
+        const prevButton = document.querySelector('.prev');
+        const nextButton = document.querySelector('.next');
+        let slideIndex = 0;
+
+function showSlides() {
+  for (let i = 0; i < slides.length; i++) {
+    slides[i].style.display = 'none';
+  }
+
+  if (window.innerWidth <= 768) {
+    slides[slideIndex].style.display = 'block';
+  } else {
+    for (let i = slideIndex; i < slideIndex + 3; i++) {
+      if (slides[i]) {
+        slides[i].style.display = 'block';
+      }
+    }
+  }
+}
+
+showSlides();
+
+prevButton.addEventListener('click', () => {
+  if (slideIndex > 0) {
+    slideIndex--;
+  } else {
+    slideIndex = slides.length - 1;
+  }
+
+  showSlides();
+});
+
+nextButton.addEventListener('click', () => {
+  if (slideIndex < slides.length - 1) {
+    slideIndex++;
+  } else {
+    slideIndex = 0;
+  }
+
+  showSlides();
+});
+
+window.addEventListener('resize', showSlides);
+
+     </script>      
+</body>
+<script src="../bootstrap/js/bootstrap.bundle.min.js"></script>
+</html>

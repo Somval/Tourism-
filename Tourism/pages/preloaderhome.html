@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style/preload.css">
+    <title>Document</title>
+</head>
+<body>
+  <!-- <div id="preloader">
+    <img src="../img/9mobile-logo.png" alt="preloader image">
+  </div>
+<script>
+    setTimeout(function(){window.location.href = "about.html"},5000)
+</script> -->
+
+<div id="preloader">
+  <div id="preloader-inner">
+  </div>
+</div>
+
+<script>
+  window.addEventListener('load', function () {
+  var preloader = document.getElementById('preloader');
+  preloader.style.display = 'block';
+  setTimeout(function(){window.location.href = "../index.html"},5000)
+});
+
+</script>
+ 
+</body>
+</html>

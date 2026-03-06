@@ -1,0 +1,10 @@
+.carousel-container {
+    display: flex;
+    overflow-x: scroll;
+    scroll-snap-type: x mandatory;
+  }
+  
+  .carouselitem {
+    flex: 0 0 calc(100% / 3); /* show 3 items at a time */
+    scroll-snap-align: start;
+  }
